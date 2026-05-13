@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phi-span-detector"
+version = "0.1.0"
+description = "Lightweight GitHub project for the phi-span-detector-deberta-v3 Hugging Face model."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "huggingface_hub>=0.23.0",
+  "torch>=2.2.0",
+  "transformers>=4.40.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
